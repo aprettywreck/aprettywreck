@@ -8,17 +8,17 @@
   <img widht=600 height=600 img src="https://imglink.cc/cdn/hzI-TEukjC.png">
 
 
-${\text{\color{#95b6f7}⠀⠀sonic⠀⠀/⠀⠀lara⠀⠀}}$
+${\text{\color{#95b6f7}⠀⠀sonic⠀⠀/⠀⠀lara⠀⠀
 
-${\text{\color{#3a478c}⠀⠀5teen⠀𖧁୧⠀she⠀⠀/⠀⠀he⠀⠀}}$
+${\text{\color{#3a478c}⠀⠀5teen⠀𖧁୧⠀she⠀⠀/⠀⠀he⠀⠀
 
-4{\text{\color{#95b6f7} ⠀bi⠀⠀'nd⠀⠀aroflux⠀⠀.⠀⠀demigirl
+4{\text{\color{#95b6f7} ⠀bi⠀⠀and⠀⠀aroflux⠀⠀.⠀⠀demigirl
 
-${\text{\color{#3a478c}⠀⠀c*h enc⠀!⠀ask⠀4⠀moot⠀୧⠀w2i⠀preferred⠀⠀}}$
+${\text{\color{#3a478c}⠀⠀c*h enc⠀!⠀ask⠀4⠀moot⠀୧⠀w2i⠀preferred⠀⠀
 
 ${\text{\color{#3a478c}⠀⠀⠀⠀}}$ 
 
-4{\text{\color{#95b6f7} ⠀୧‿̩͙ ˖︵ ꕀ⠀ 🦔⠀ ꕀ ︵˖ ‿̩͙୨ ⠀}}$
+4{\text{\color{#95b6f7} ⠀୧‿̩͙ ˖︵ ꕀ⠀ 🦔⠀ ꕀ ︵˖ ‿̩͙୨ ⠀
 
 
 <div align="center">
