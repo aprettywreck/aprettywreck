@@ -29,7 +29,7 @@ ${\text{\color{#3a478c}⠀⠀⠀⠀}}$
 ${\text{\color{#3a478c}⠀⠀⠀⠀}}$ 
 
 
-ㅤ<a href="https://pronouns.cc/@aprettywreck">
+ㅤ<a href="https://pronouns.cc/@prettywreck">
   <img widht=100 height=100 img src="https://imglink.cc/cdn/Bcj9Rz674y.png">
 </a>ㅤ  ︵︵︵ㅤ  <a href="https://chilidawgs.straw.page/">
   <img widht=100 height=100 img src="https://imglink.cc/cdn/gGGrIz3CJM.png">
